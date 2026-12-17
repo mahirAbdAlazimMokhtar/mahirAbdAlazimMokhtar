@@ -1,28 +1,41 @@
-# Mahir Abd Alazim Mokhtar
+<h1 align="center">Mahir Abd Alazim Mokhtar</h1>
+<p align="center">
+  <strong>Mobile Application Engineer · Flutter &amp; Dart</strong><br>
+  Jeddah, Saudi Arabia · Open to full-time mobile engineering roles
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahirabdalazim/">LinkedIn</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.tafeelak.app">Tafeelak on Google Play</a> ·
+  <a href="https://apps.apple.com/tr/app/camsec/id6754340232">CAMSEC on the App Store</a>
+</p>
 
-**Flutter Developer · Mobile Application Engineer · Jeddah, Saudi Arabia**
+I have **6+ years in software engineering**, including four years building Flutter apps. As co-founder and CTO of **Tafeelak**, I took a digital storefront from a web concept to a mobile launch in **16 days**. The app has since reached **200,000 downloads on Google Play**.
 
-I build mobile apps for payments, order tracking and field services. I have 6+ years of software engineering experience, including 4 years working with Flutter and Dart.
+## Selected engineering work
 
-[LinkedIn](https://www.linkedin.com/in/mahirabdalazim/) · Open to mobile engineering roles in Jeddah
-
-## Shipped work
-
-- **[Tafeelak · Google Play](https://play.google.com/store/apps/details?id=com.tafeelak.app)** — As co-founder and CTO, I built the Flutter app and launched it in 16 days. It has reached 200,000 Google Play downloads. I also built the PHP and MySQL APIs and integrated Cashi, Bravo and bank transfers.
-- **[CAMSEC · App Store](https://apps.apple.com/tr/app/camsec/id6754340232)** — I built the iOS app for tracking service visits, uploading photos and receiving status updates in Arabic and English.
-- **Ezzk** — I worked on live dispatch and vehicle tracking using Dart streams, WebSockets, Google Maps and Mapbox.
+| Product | My contribution |
+| :--- | :--- |
+| **Tafeelak** | Built the Flutter app and its REST APIs with PHP and MySQL. Integrated Cashi, Bravo and bank transfers into checkout. |
+| **CAMSEC** | Shipped the iOS app for field service visits. Customers can track requests, share photos and receive updates in Arabic or English. |
+| **Ezzk** | Built a dispatch engine using Dart streams and WebSockets for over 1,500 concurrent users at peak. Integrated live vehicle routes with Google Maps and Mapbox. |
 
 ## Code samples
 
-- [Hero Market](https://github.com/mahirAbdAlazimMokhtar/hero_market) — A Flutter storefront UI with light and dark themes. The [app entry point](https://github.com/mahirAbdAlazimMokhtar/hero_market/blob/main/lib/main.dart) shows how the app connects routing, user state and theme selection.
-- [Testing a remote data source](https://github.com/mahirAbdAlazimMokhtar/post_with_unit_test/blob/master/test/datasources/remote_datasource_test.dart) — A focused Dart test that uses Mockito to simulate a successful network response and check the resulting list of posts.
+**[Flutter app setup and theming ↗](https://github.com/mahirAbdAlazimMokhtar/hero_market/blob/main/lib/main.dart)**<br>
+See how Hero Market connects user state, routing and theme selection to `MaterialApp.router`.
 
-## Independent digital health case study
+**[Testing a remote data source ↗](https://github.com/mahirAbdAlazimMokhtar/post_with_unit_test/blob/master/test/datasources/remote_datasource_test.dart)**<br>
+A Dart unit test uses Mockito to return a successful Dio response and checks that the data source converts it into the expected list of posts.
 
-**What happens when the connection drops after a patient pays for an appointment?**
+## Independent case study · Appointment booking
 
-I’m exploring how a booking app can show payment and appointment status separately. The prototype uses fictional data to simulate four outcomes, including a delayed confirmation and a payment with no matching booking. The key design decision is to check the existing request before offering another payment attempt.
+**What should a patient see if the connection drops after payment?**
 
-## Tools I use
+A successful charge can leave a patient unsure whether the clinic reserved a time slot. I explored that gap in an interactive HTML prototype using fictional data.
 
-Flutter, Dart, Java, Kotlin, BLoC/Cubit, Provider, Dio, Firebase, REST APIs, WebSockets and GitHub Actions.
+The prototype tracks payment and booking separately. It checks the original request when connectivity returns. If the payment went through but the appointment is missing, the patient can open a follow-up request without paying again.
+
+---
+
+**Mobile** · Flutter, Dart, Kotlin, Java, BLoC/Cubit, Provider<br>
+**Integration and testing** · REST APIs, WebSockets, Firebase, Dio, Mockito, GitHub Actions
