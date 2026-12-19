@@ -1,6 +1,6 @@
 <h1 align="center">Mahir Abd Alazim Mokhtar</h1>
 <p align="center">
-  <strong>Mobile Application Engineer · Flutter &amp; Dart</strong><br>
+  <strong>Senior Flutter Developer · Mobile Software Engineer</strong><br>
   Jeddah, Saudi Arabia · Open to full-time mobile engineering roles
 </p>
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="https://apps.apple.com/tr/app/camsec/id6754340232">CAMSEC on the App Store</a>
 </p>
 
-I have **6+ years in software engineering**, including four years building Flutter apps. As co-founder and CTO of **Tafeelak**, I took a digital storefront from a web concept to a mobile launch in **16 days**. The app has since reached **200,000 downloads on Google Play**.
+I build mobile apps for payments, live dispatch and field service. I have **6+ years of software engineering experience** across native Android and Flutter. As co-founder and CTO of **Tafeelak**, I built and launched a digital commerce app that has passed **200,000 downloads on Google Play**.
 
 ## Selected engineering work
 
@@ -17,12 +17,15 @@ I have **6+ years in software engineering**, including four years building Flutt
 | :--- | :--- |
 | **Tafeelak** | Built the Flutter app and its REST APIs with PHP and MySQL. Integrated Cashi, Bravo and bank transfers into checkout. |
 | **CAMSEC** | Shipped the iOS app for field service visits. Customers can track requests, share photos and receive updates in Arabic or English. |
-| **Ezzk** | Built a dispatch engine using Dart streams and WebSockets for over 1,500 concurrent users at peak. Integrated live vehicle routes with Google Maps and Mapbox. |
+| **Ezzk** | Built a dispatch engine using Dart streams and WebSockets. Integrated live vehicle routes with Google Maps and Mapbox. |
 
 ## Code samples
 
 **[Flutter app setup and theming ↗](https://github.com/mahirAbdAlazimMokhtar/hero_market/blob/main/lib/main.dart)**<br>
 See how Hero Market connects user state, routing and theme selection to `MaterialApp.router`.
+
+**[BLoC and Cubit side by side ↗](https://github.com/mahirAbdAlazimMokhtar/advice_clean_arch)**<br>
+Compare two ways to request advice and display loading, success and failure states.
 
 **[Testing a remote data source ↗](https://github.com/mahirAbdAlazimMokhtar/post_with_unit_test/blob/master/test/datasources/remote_datasource_test.dart)**<br>
 A Dart unit test uses Mockito to return a successful Dio response and checks that the data source converts it into the expected list of posts.
@@ -38,4 +41,4 @@ The prototype tracks payment and booking separately. It checks the original requ
 ---
 
 **Mobile** · Flutter, Dart, Kotlin, Java, BLoC/Cubit, Provider<br>
-**Integration and testing** · REST APIs, WebSockets, Firebase, Dio, Mockito, GitHub Actions
+**Integration and testing** · REST APIs, WebSockets, Firebase, Dio, Mockito
